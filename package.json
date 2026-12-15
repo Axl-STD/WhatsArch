@@ -1,0 +1,13 @@
+{
+  "name": "whatsarch",
+  "productName": "WhatsArch",
+  "version": "0.1.0",
+  "description": "Cliente de escritorio para web.whatsapp.com en Arch Linux (Wayland/Hyprland)",
+  "license": "GPL-3.0-or-later",
+  "main": "src/main.js",
+  "desktopName": "io.github.axlstd.WhatsArch.desktop",
+  "scripts": {
+    "start": "electron43 .",
+    "test": "node --test test/"
+  }
+}

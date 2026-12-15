@@ -1,0 +1,6 @@
+/* Solo propiedades estándar: las clases de WhatsApp Web están ofuscadas y cambian sin aviso. */
+:root {
+  color-scheme: dark;
+  scrollbar-color: #333333 transparent;
+  scrollbar-width: thin;
+}

@@ -1,0 +1,21 @@
+# Maintainer: Axl-STD
+pkgname=whatsarch
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Cliente de escritorio para web.whatsapp.com (Wayland/Hyprland)'
+arch=('any')
+license=('GPL-3.0-or-later')
+depends=('electron43' 'xdg-desktop-portal' 'pipewire')
+optdepends=('xdg-desktop-portal-hyprland: compartir pantalla en Hyprland')
+source=()
+
+# Construye desde el repo local: cd packaging && makepkg -si
+package() {
+  local root="$startdir/.."
+  install -Dm644 -t "$pkgdir/usr/lib/whatsarch" "$root/package.json"
+  install -Dm644 -t "$pkgdir/usr/lib/whatsarch/src" "$root"/src/*.{js,css,html}
+  install -Dm644 -t "$pkgdir/usr/lib/whatsarch/assets" "$root"/assets/*
+  install -Dm755 "$root/packaging/whatsarch.sh" "$pkgdir/usr/bin/whatsarch"
+  install -Dm644 -t "$pkgdir/usr/share/applications" "$root/packaging/io.github.axlstd.WhatsArch.desktop"
+  install -Dm644 "$root/assets/icon.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/io.github.axlstd.WhatsArch.svg"
+}

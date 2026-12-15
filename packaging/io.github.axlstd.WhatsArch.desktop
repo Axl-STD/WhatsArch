@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=WhatsArch
+Comment=WhatsApp Web para Arch Linux
+Exec=whatsarch
+Icon=io.github.axlstd.WhatsArch
+Terminal=false
+Categories=Network;InstantMessaging;Chat;
+StartupWMClass=io.github.axlstd.WhatsArch
+StartupNotify=true
