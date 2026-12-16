@@ -89,7 +89,8 @@ function createWindow() {
   // WhatsApp pone "(n) WhatsApp" en el título al haber no leídos.
   wc.on('page-title-updated', (_e, title) => tray?.setToolTip(title));
 
-  win.once('ready-to-show', showWindow);
+  // --hidden (autostart): arranca solo en la bandeja.
+  if (!app.commandLine.hasSwitch('hidden')) win.once('ready-to-show', showWindow);
   win.on('close', (event) => {
     if (quitting) return;
     event.preventDefault();

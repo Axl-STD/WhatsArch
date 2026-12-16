@@ -58,15 +58,15 @@ To update: `git pull && packaging/install-local.sh` (the installed copy is repla
 
 The window class is `io.github.axlstd.WhatsArch`. Use it in your window rules, for example to send WhatsArch to its own workspace.
 
-To start it with your session, in Hyprland's Lua config (0.55+):
+To start it with your session, hidden in the tray, in Hyprland's Lua config (0.55+):
 
 ```lua
 hl.on("hyprland.start", function()
-  hl.exec_cmd("whatsarch")
+  hl.exec_cmd("whatsarch --hidden")
 end)
 ```
 
-On the older `hyprland.conf` syntax: `exec-once = whatsarch`.
+On the older `hyprland.conf` syntax: `exec-once = whatsarch --hidden`. Click the tray icon, or launch WhatsArch again, to show the window.
 
 To force XWayland for some reason: `whatsarch --ozone-platform=x11`.
 
